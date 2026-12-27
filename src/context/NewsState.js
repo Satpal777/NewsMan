@@ -7,10 +7,7 @@ const NewsState = (props)=>{
     })
 
     const [output, setOutput] = useState([])
-    // const holder;
-    const setOut = (data)=>{
-       setOutput(data)
-    }
+    const setOut = setOutput;
 
     const updateFilter = (boolValue,dataValue)=>{
          setFilter((previousState) => {
