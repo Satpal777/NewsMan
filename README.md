@@ -9,7 +9,21 @@ NewsMan is a website made using reactjs and Newsapi by newsapi.org
 - Short News
 - Light/Dark mode
 
-# Getting Started with Create React App
+## Preview
+
+![NewsMan with three sample technology stories](screenshots/headlines.jpg)
+
+The screenshot uses sample articles and illustrations to demonstrate the layout. It does not show a live news feed.
+
+## Local setup
+
+1. Run `npm ci` to install the locked dependencies.
+2. Supply `REACT_APP_API_KEY` in your local shell before running `npm start`. Restart the server after changing the value.
+3. Open [localhost on port 3000](http://localhost:3000/).
+
+Create React App embeds this value in the browser bundle. Keep credentials out of Git and use a server-side proxy before publishing a site that needs a private key.
+
+## Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
